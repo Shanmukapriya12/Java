@@ -1,0 +1,27 @@
+import java.util.Scanner;
+
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter name: ");
+        String name = sc.nextLine();
+
+        System.out.print("Enter 3 marks: ");
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+        int c = sc.nextInt();
+
+        int total = a + b + c;
+        double avg = total / 3.0;
+
+        System.out.println("Name: " + name);
+        System.out.println("Total: " + total);
+        System.out.println("Average: " + avg);
+
+        if (a >= 35 && b >= 35 && c >= 35)
+            System.out.println("Pass");
+        else
+            System.out.println("Fail");
+    }
+}
